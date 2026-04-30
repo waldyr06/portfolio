@@ -1,5 +1,58 @@
-.sidebar{
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Noto Sans", sans-serif;
+
+}
+
+#foto{
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 500px;
+}
+
+#sidebar{
+    display: flex;
+    flex-direction: column;
     color: #FFFFFF;
     background: #1F456E;
-    padding: 40px 0px 0px;
+    padding: 10px 0px 0px;
+    min-height: 100vh;
+    width: 450px;
+}
+
+#sidebar_header span:last-child{
+    padding: 5px 0px 0px;
+    font-size: 12px;
+}
+
+#user{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 24px;
+    text-align: center;
+    padding: 24px;
+}
+
+#user_infos{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+body{
+    display: flex;
+    min-width: 100vh;
+    background-color: aquamarine;
+}
+
+#sidebar-footer{
+    margin-top: auto;
+    padding: 24px;
+    font-size: 12px;
 }
